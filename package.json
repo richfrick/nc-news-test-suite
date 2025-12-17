@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "test:web": "npx playwright test -c web-app/playwright.config.ts",
     "generate:request-bodies": "json2ts --input schemas/request-schemas --output types/request-bodies --cwd schemas/request-schemas",
     "generate:response-bodies": "json2ts --input schemas/response-schemas --output types/response-bodies --cwd schemas/response-schemas"
   },
