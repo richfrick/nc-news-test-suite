@@ -17,11 +17,14 @@
     "@playwright/test": "^1.56.1",
     "@types/node": "^24.10.0",
     "ajv": "^8.17.1",
+    "appium-uiautomator2-driver": "^6.7.1",
+    "appium-xcuitest-driver": "^10.11.0",
     "genson-js": "^0.0.8",
     "got": "^14.6.4",
     "json-schema-to-typescript": "^15.0.4"
   },
   "dependencies": {
+    "appium": "^3.1.2",
     "dotenv": "^17.2.3"
   }
 }
