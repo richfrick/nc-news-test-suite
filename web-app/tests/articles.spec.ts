@@ -1,7 +1,7 @@
 import { expect } from '@playwright/test';
-import { test } from '../utils/fixtures';
-import articleRequestPayload from '../request-objects/POST-article.json';
-import { generateRandomArticleBody } from '../utils/datd-generator';
+import { test } from '../utils/fixtures.js';
+import articleRequestPayload from '../request-objects/POST-article.json' with { type: 'json' };
+import { generateRandomArticleBody } from '../utils/datd-generator.js';
 
 test('Retrieve all articles', async ({ api }) => {
   const response = await api

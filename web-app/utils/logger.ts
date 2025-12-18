@@ -1,4 +1,4 @@
-import { Request_Method } from '../consts/requestMetods';
+import { Request_Method } from '../consts/requestMetods.js';
 
 export class APILogger {
   private recentLogs: any[] = [];

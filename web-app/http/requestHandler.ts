@@ -1,6 +1,6 @@
-import { APILogger } from '../utils/logger';
-import { HttpClient } from './httpClient';
-import type { MethodResponse, MethodBody, MethodQuery } from './types';
+import { APILogger } from '../utils/logger.js';
+import { HttpClient } from './httpClient.js';
+import type { MethodResponse, MethodBody, MethodQuery } from './types.js';
 
 export class RequestHandler<P extends string = string> {
   private baseUrl?: string | undefined;

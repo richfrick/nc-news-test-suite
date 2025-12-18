@@ -1,11 +1,11 @@
 import { test as base } from '@playwright/test';
 
-import { APILogger } from './logger';
-import { config } from '../api-test.config';
-import { createAuthToken } from '../helpers/createAuthToken';
-import { setCustomExpectLogger } from './custom-expect';
-import { PlaywrightHttpClient } from '../http/playwrightHttpClient';
-import { RequestHandler } from '../http/requestHandler';
+import { APILogger } from './logger.js';
+import { config } from '../api-test.config.js';
+import { createAuthToken } from '../helpers/createAuthToken.js';
+import { setCustomExpectLogger } from './custom-expect.js';
+import { PlaywrightHttpClient } from '../http/playwrightHttpClient.js';
+import { RequestHandler } from '../http/requestHandler.js';
 
 export type TestOpions = {
   api: RequestHandler<any>;

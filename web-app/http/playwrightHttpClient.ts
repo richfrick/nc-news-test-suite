@@ -1,5 +1,5 @@
 import { APIRequestContext } from '@playwright/test';
-import { HttpClient } from './httpClient';
+import { HttpClient } from './httpClient.js';
 
 export class PlaywrightHttpClient implements HttpClient {
   constructor(private ctx: APIRequestContext) {}

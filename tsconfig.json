@@ -1,19 +1,19 @@
 {
   "compilerOptions": {
-    "target": "ES2022", // Keep your safe modern target
-    "module": "Node16", // Keep your modern module system
-    "moduleResolution": "node16", // Keep your modern resolution
-    "lib": ["ESNext", "DOM"], // Keep DOM for browser-side scripts
-    "resolveJsonModule": true, // Useful for reading test data from .json files
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ESNext", "DOM"],
+    "resolveJsonModule": true,
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "baseUrl": ".",
     "paths": {
-      "@shared/*": ["shared/*"]
+      "@shared/*": ["shared/*.ts"]
     },
-    "outDir": "dist" // Global output folder
+    "outDir": "dist"
   },
   "exclude": ["node_modules"]
 }

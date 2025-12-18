@@ -5,9 +5,10 @@
       "node",
       "webdriverio",
       "@wdio/mocha-framework",
-      "@wdio/globals",
+      "@wdio/globals/types",
       "expect-webdriverio"
-    ]
+    ],
+    "rootDir": ".."
   },
-  "include": ["**/*.ts", "wdio.conf.ts"]
+  "include": ["**/*.ts", "wdio.conf.ts", "../shared/**/*.ts"]
 }

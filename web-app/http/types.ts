@@ -1,5 +1,5 @@
-import { ResponseTypes } from '../types/response-bodies/responseTypes';
-import { ResolvePath } from './PathResolver';
+import { ResponseTypes } from '../types/response-bodies/responseTypes.js';
+import { ResolvePath } from './PathResolver.js';
 
 type Resolved<P extends string> = ResolvePath<P> & keyof ResponseTypes;
 /**

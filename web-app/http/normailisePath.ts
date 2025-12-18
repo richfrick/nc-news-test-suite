@@ -1,4 +1,4 @@
-import { ResponseTypes } from '../types/response-bodies/responseTypes';
+import { ResponseTypes } from '../types/response-bodies/responseTypes.js';
 
 /**
  * At runtime we can only use regex patterns.

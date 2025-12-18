@@ -1,4 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
+import { fileURLToPath } from 'url';
 import path from 'path';
 
 /**
@@ -9,7 +10,9 @@ import path from 'path';
 // dotenv.config({ path: path.resolve(__dirname, '.env') });
 
 // Define the output directory path relative to THIS config file's location
-const outputDirectory = path.resolve(__dirname, 'test-results');
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const outputDirectory = path.join(__dirname, 'test-results');
 
 /**
  * See https://playwright.dev/docs/test-configuration.
@@ -30,7 +33,7 @@ export default defineConfig({
     [
       'html',
       {
-        outputFolder: path.resolve(outputDirectory, 'html-report'),
+        outputFolder: path.join(__dirname, 'playwright-report'),
         open: 'never',
       },
     ],

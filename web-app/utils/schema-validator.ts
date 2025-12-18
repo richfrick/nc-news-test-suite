@@ -1,6 +1,6 @@
 import fs from 'fs/promises';
 import path from 'path';
-import Ajv from 'ajv';
+import { Ajv } from 'ajv';
 import { createSchema } from 'genson-js';
 
 const SCHEMA_BASE_PATH = './web-app/schemas/response-schemas';

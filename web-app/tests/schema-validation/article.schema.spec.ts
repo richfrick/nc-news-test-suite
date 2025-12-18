@@ -1,8 +1,8 @@
-import { ArticleRequestBody } from '../../types/request-bodies/articles/articles';
-import { expect } from '../../utils/custom-expect';
-import { test } from '../../utils/fixtures';
-import articleRequestPayload from '../../request-objects/POST-article.json';
-import { generateRandomArticleBody } from '../../utils/datd-generator';
+import { ArticleRequestBody } from '../../types/request-bodies/articles/articles.js';
+import { expect } from '../../utils/custom-expect.js';
+import { test } from '../../utils/fixtures.js';
+import articleRequestPayload from '../../request-objects/POST-article.json' with { type: 'json' };
+import { generateRandomArticleBody } from '../../utils/datd-generator.js';
 
 test('Validate GET articles schema', async ({ api }) => {
   const response = await api.path(`/api/articles`).get(200);

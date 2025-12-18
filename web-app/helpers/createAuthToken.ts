@@ -1,8 +1,8 @@
 import { request } from '@playwright/test';
-import { APILogger } from '../utils/logger';
-import { RequestHandler } from '../http/requestHandler';
-import { config } from '../api-test.config';
-import { PlaywrightHttpClient } from '../http/playwrightHttpClient';
+import { APILogger } from '../utils/logger.js';
+import { RequestHandler } from '../http/requestHandler.js';
+import { config } from '../api-test.config.js';
+import { PlaywrightHttpClient } from '../http/playwrightHttpClient.js';
 
 export async function createAuthToken(email: string, password: string) {
   const context = await request.newContext();

@@ -1,4 +1,4 @@
-import { ResponseTypes } from '../types/response-bodies/responseTypes';
+import { ResponseTypes } from '../types/response-bodies/responseTypes.js';
 
 /**
  * Break a path into segments (at compile time)

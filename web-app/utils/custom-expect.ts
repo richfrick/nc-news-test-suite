@@ -1,6 +1,6 @@
 import { expect as baseExpect } from '@playwright/test';
-import { APILogger } from './logger';
-import { validateSchema } from './schema-validator';
+import { APILogger } from './logger.js';
+import { validateSchema } from './schema-validator.js';
 
 let apiLogger: APILogger;
 
