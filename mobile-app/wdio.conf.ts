@@ -62,7 +62,7 @@ export const config: WebdriverIO.Config = {
       //   platformName: 'Android',
       //   browserName: 'Chrome',
       'appium:platformName': 'Android',
-      'appium:platformVersion': '12.0',
+      'appium:platformVersion': '16.0',
       'appium:deviceName': 'Pixel 9 Pro XL',
       'appium:automationName': 'UiAutomator2',
       'appium:app': path.join(__dirname, 'app/android/ApiDemos-debug.apk'),
