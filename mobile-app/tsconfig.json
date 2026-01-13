@@ -1,0 +1,14 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": [
+      "node",
+      "webdriverio",
+      "@wdio/mocha-framework",
+      "@wdio/globals/types",
+      "expect-webdriverio"
+    ],
+    "rootDir": ".."
+  },
+  "include": ["**/*.ts", "wdio.conf.ts", "../shared/**/*.ts"]
+}
